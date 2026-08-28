@@ -1,0 +1,4 @@
+requests
+gps
+gpiozero
+RPi.GPIO
