@@ -1,5 +1,7 @@
 # musical-octo-waffle
 
+This file covers the planned hardware for the project, and will provide links to where the items can be purchased.
+
 ##
 2x limit switch
 1x stepper
